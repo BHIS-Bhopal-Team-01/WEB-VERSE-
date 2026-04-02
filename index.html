@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Voice for Peace</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: #f4f9ff;
+        color: #333;
+    }
+    header {
+        background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+                    url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee') center/cover fixed;
+        height: 100vh;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+    }
+    header h1 {
+        font-size: 3.5rem;
+        letter-spacing: 2px;
+        text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+    }
+    header p {
+        font-size: 1.3rem;
+        max-width: 650px;
+    }
+    header .btn {
+        margin-top: 20px;
+        padding: 12px 25px;
+        font-size: 1rem;
+        background: #89CFF0;
+        color: #000;
+        text-decoration: none;
+        border-radius: 6px;
+        transition: 0.3s;
+    }
+    header .btn:hover {
+        background: #5cb3e6;
+    }
+
+    nav {
+        background: white;
+        padding: 12px 30px;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        position: sticky;
+        top: 0;
+        z-index: 999;
+    }
+    nav ul {
+        display: flex;
+        list-style: none;
+        justify-content: center;
+        gap: 30px;
+        padding: 0;
+        margin: 0;
+    }
+    nav a {
+        text-decoration: none;
+        color: #333;
+        font-weight: 600;
+    }
+
+    section {
+        padding: 60px 10%;
+    }
+    h2 {
+        text-align: center;
+        font-size: 2.4rem;
+        margin-bottom: 25px;
+        color: #2a4e6c;
+    }
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+    }
+    .card {
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+        text-align: center;
+        transition: 0.3s;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    .gallery img {
+        width: 100%;
+        border-radius: 12px;
+    }
+
+    footer {
+        background: #2a4e6c;
+        color: white;
+        padding: 50px;
+        text-align: center;
+        margin-top: 40px;
+    }
+</style>
+
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Peace Gallery</a></li>
+        <li><a href="#lab">Peace Lab</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header id="home">
+    <h1>Voice for Peace</h1>
+    <p>Together, we rise as one voice for peace, unity, harmony, and global understanding.</p>
+    <a href="#about" class="btn">Join the Movement</a>
+</header>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p style="font-size:1.1rem; text-align:center; max-width:800px; margin:auto;">
+        Voice for Peace is a global initiative focused on promoting unity, harmony, and compassion.
+        We inspire individuals to share stories, express creativity, and take action for a more peaceful world.
+    </p>
+
+    <div class="grid" style="margin-top:40px;">
+        <div class="card">
+            <h3>Our Mission</h3>
+            <p>To inspire people everywhere to speak, act, and create for peace.</p>
+        </div>
+        <div class="card">
+            <h3>Our Vision</h3>
+            <p>A world where kindness, empathy, and understanding guide our choices.</p>
+        </div>
+        <div class="card">
+            <h3>Core Values</h3>
+            <p>Unity • Compassion • Action • Respect • Global Understanding</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Peace Gallery</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+        Explore voices, stories, art, and expressions of peace from around the world.
+    </p>
+
+    <div class="grid gallery" style="margin-top:30px;">
+        <img src="https://images.unsplash.com/photo-1493836512294-502baa1986e2" alt="Peace Hands">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429" alt="Earth">
+        <img src="https://images.unsplash.com/photo-1499084732479-de2c02d45fc4" alt="Unity">
+    </div>
+</section>
+
+<section id="lab">
+    <h2>Peace Creator Lab</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+        Create art, posters, peace pledges, and interactive activities promoting harmony.
+    </p>
+
+    <div class="grid" style="margin-top:30px;">
+        <div class="card">
+            <h3>Peace Poster Maker</h3>
+            <p>Design a digital peace poster using shapes, symbols, and quotes.</p>
+        </div>
+        <div class="card">
+            <h3>Peace Quiz</h3>
+            <p>Discover what kind of peace ambassador you are.</p>
+        </div>
+        <div class="card">
+            <h3>Peace Pledge</h3>
+            <p>Write your pledge and download a certificate.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p style="text-align:center;">Have ideas or want to collaborate? We'd love to hear from you.</p>
+
+    <div style="max-width:600px; margin:auto; margin-top:30px;">
+        <input type="text" placeholder="Your Name" style="width:100%; padding:12px; border-radius:6px; margin-bottom:12px;">
+        <input type="email" placeholder="Your Email" style="width:100%; padding:12px; border-radius:6px; margin-bottom:12px;">
+        <textarea placeholder="Message" style="width:100%; padding:12px; border-radius:6px; height:120px;"></textarea>
+        <button style="width:100%; padding:14px; font-size:1.1rem; background:#89CFF0; border:none; border-radius:6px; margin-top:10px;">Send Message</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Voice for Peace | Spreading Harmony Worldwide</p>
+</footer>
+
+</body>
+</html>
